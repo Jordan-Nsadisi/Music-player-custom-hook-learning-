@@ -9,8 +9,6 @@ Ce projet est un mini lecteur audio réalisé avec **React**. Il a été conçu 
 - 🎵 Lecture et pause de l'audio.
 - ⏱️ Affichage du temps actuel et de la durée totale.
 - 📈 Barre de progression visuelle de la lecture.
-- 🎯 Design responsive avec styles personnalisés.
-- ✅ Focus personnalisé sur le bouton (`outline` bleu personnalisé).
 
 ---
 
