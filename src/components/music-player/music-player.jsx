@@ -28,7 +28,6 @@ export const MusicPlayer = () => {
             </div>
 
             <progress className={styles.progressBar} value={currentTime} max={duration} />
-            {/* <progress value={null} /> */}
         </div>
     </>)
 }
