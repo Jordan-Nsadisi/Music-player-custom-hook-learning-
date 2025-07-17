@@ -1,4 +1,3 @@
-import './App.css'
 import { MusicPlayer } from './components/music-player/music-player'
 
 function App() {
