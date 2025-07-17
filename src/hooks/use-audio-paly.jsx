@@ -32,7 +32,7 @@ export function useAudioPaly(audioSrc) {
             audio.removeEventListener('loadedmetadata', updateDuration)
         }
 
-    }, [audio, updateCurrentTime, updateDuration] //les dépendances
+    }, [] //les dépendances
     )
 
 
@@ -46,7 +46,11 @@ export function useAudioPaly(audioSrc) {
         setIsPlaying(false) //et on set l'etat de lecture à false
     }
 
-    return (
-        <div></div>
-    )
+    return {
+        isPlaying,
+        currentTime,
+        duration,
+        play,
+        pause
+    }
 }
