@@ -36,6 +36,16 @@ export function useAudioPaly(audioSrc) {
     )
 
 
+    const play = () => { //mis en place de la fonction qui permet de jouée l'audio
+        audioRef.current.play() // on joue l'audio courant mis en référence
+        setIsPlaying(true) //et on set l'etat de lecture à true
+    }
+
+    const pause = () => { //mis en place de la fonction qui permet de jouée l'audio
+        audioRef.current.pause() // on met sur pause l'audio courant mis en référence
+        setIsPlaying(false) //et on set l'etat de lecture à false
+    }
+
     return (
         <div></div>
     )
