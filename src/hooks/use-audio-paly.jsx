@@ -1,7 +1,7 @@
 //hook personnaliser
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
-export function useAudioPaly(audioSrc) {
+export function useAudioPlay(audioSrc) {
 
     const [isPlaying, setIsPlaying] = useState(false) //etat de lecture
     const [currentTime, setCurrentTime] = useState(0) //temps actuel
@@ -32,8 +32,7 @@ export function useAudioPaly(audioSrc) {
             audio.removeEventListener('loadedmetadata', updateDuration)
         }
 
-    }, [] //les dépendances
-    )
+    }, [])
 
 
     const play = () => { //mis en place de la fonction qui permet de jouée l'audio
