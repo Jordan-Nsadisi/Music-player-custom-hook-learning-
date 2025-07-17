@@ -23,10 +23,10 @@ export const MusicPlayer = () => {
             </button>
 
             <div className={styles.timer} >
-                <span>0:00</span>/<span>3:00</span>
+                <span>{currentTime}</span>/<span>{duration}</span>
             </div>
 
-            <progress className={styles.progressBar} value={1} max={3} />
+            <progress className={styles.progressBar} value={currentTime} max={duration} />
             {/* <progress value={null} /> */}
         </div>
     )
