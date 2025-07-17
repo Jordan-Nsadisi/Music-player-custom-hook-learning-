@@ -27,7 +27,7 @@ export function useAudioPaly(audioSrc) {
         audio.addEventListener('timeupdate', updateCurrentTime) //on ecoute l'évenement 'timeupdate' de la methode 'addEventListener', pour que une fois écouté, on joue la fonction qui met à jours le temps actuel
         audio.addEventListener('loadedmetadata', updateDuration) //pareil mais on ecoute 'loadedmetadata' (chargement des données) pour mettre à jours la durée
 
-        return () => { //démontage des écoutes dévénement une fois joué
+        return () => { //démontage des écoutes dévénement une fois joué, et nettoie à la fois le câches
             audio.removeEventListener('timeupdate', updateCurrentTime)
             audio.removeEventListener('loadedmetadata', updateDuration)
         }
