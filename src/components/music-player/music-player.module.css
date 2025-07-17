@@ -30,7 +30,8 @@
 }
 
 .progressBar {
-  width: 120px; 
+  width: 80%;
+  min-width: 90px;
   height: 5px;
   appearance: none;
   border-radius: 9999px;
