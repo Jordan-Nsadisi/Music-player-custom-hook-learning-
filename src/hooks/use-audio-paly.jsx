@@ -51,6 +51,9 @@ export function useAudioPlay(audioSrc) {
         return `${minutes}:${second < 10 ? "0" : ""}${second}` //
     }
 
+    const fullPath = audioRef.current?.currentSrc; // Récupère le chemin complet de l'audio courant
+    const fileName = fullPath?.split("/").pop(); // Récupère le nom du fichier à partir du chemin complet
+
     return {
         isPlaying,
         currentTime,
@@ -58,6 +61,7 @@ export function useAudioPlay(audioSrc) {
         duration,
         durationFormatedTime: formatTime(duration), // currentTime formater, stocker dans une variable
         play,
-        pause
+        pause,
+        fileName: fileName // retourne le nom du fichier
     }
 }
