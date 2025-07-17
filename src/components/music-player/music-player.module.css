@@ -7,57 +7,46 @@
   border-radius: 9999px;
   border: 1px solid #201f1f;
   padding: 0.6em 1.5em 0.6em 0.6em;
+  gap: 10px;
 }
 
 .buttonPrimary {
-  border-radius: 9999px;
-  border: 1px solid transparent;
-  padding: 0.6em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
   display: flex;
   align-items: center;
-  gap: 5px;
-}
-
-.buttonPrimary:hover {
-  background-color: rgba(59, 121, 246, 0.15);
-  border-color: rgba(59, 121, 246, 0.25);
-}
-
-.buttonPrimary:focus,
-.buttonPrimary:focus-visible {
-  outline: 4px auto rgba(59, 121, 246, 0.25);
+  justify-content: space-between;
+  width: fit-content; /* empêche le bouton de prendre toute la largeur */
+  gap: 10px;
+  padding: 0.6em 1em;
+  background-color: #1a1a1a;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  cursor: pointer;
 }
 
 .timer {
-  flex-shrink: 0;
-  margin: 0 10px;
   font-size: 0.8rem;
   color: #2870ff;
-  width: 100px;
+  white-space: nowrap; /* Empêche le texte de sauter à la ligne */
 }
+
 .progressBar {
-  width: 100%;
+  width: 80px; 
   height: 5px;
   appearance: none;
+  border-radius: 9999px;
 }
 
 .progressBar::-webkit-progress-bar {
   border-radius: 9999px;
-  background-color: rgba(59, 121, 246, 0.25); /* Couleur de fond */
+  background-color: rgba(59, 121, 246, 0.25);
 }
 
 .progressBar::-webkit-progress-value {
   border-radius: 9999px;
-  background-color: #2870ff; /* Couleur de la barre de progression */
+  background-color: #2870ff;
 }
 
 .progressBar::-moz-progress-bar {
   border-radius: 9999px;
-  background-color: #2870ff; /* Couleur de la barre de progression pour Firefox */
+  background-color: #2870ff;
 }
