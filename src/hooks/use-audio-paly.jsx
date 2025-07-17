@@ -45,10 +45,18 @@ export function useAudioPlay(audioSrc) {
         setIsPlaying(false) //et on set l'etat de lecture à false
     }
 
+    const formatTime = (seconds) => { //fonction qui format le temps
+        const minutes = Math.floor(seconds / 60) //format les minutes
+        const second = Math.floor(seconds % 60) //format les seconds en minute seconde
+        return `${minutes}:${second < 10 ? "0" : ""}${second}` //
+    }
+
     return {
         isPlaying,
         currentTime,
+        currentFormatedTime: formatTime(currentTime), // currentTime formater, stocker dans une variable
         duration,
+        durationFormatedTime: formatTime(duration), // currentTime formater, stocker dans une variable
         play,
         pause
     }
