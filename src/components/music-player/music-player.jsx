@@ -4,7 +4,7 @@ import styles from "../music-player/music-player.module.css"
 
 export const MusicPlayer = () => {
 
-    const { isPlaying, currentTime, duration, play, pause } = useAudioPlay("./audio/song.mp3") //recuperation des outils retourné pour le custom hook, on lui passe (audioSrc) qu'il es censé avoir en paramètre
+    const { isPlaying, currentTime, duration, play, pause, currentFormatedTime, durationFormatedTime } = useAudioPlay("./audio/song.mp3") //recuperation des outils retourné pour le custom hook, on lui passe (audioSrc) qu'il es censé avoir en paramètre
     return (
         <div className={styles.container} >
             <button
@@ -23,7 +23,7 @@ export const MusicPlayer = () => {
             </button>
 
             <div className={styles.timer} >
-                <span>{currentTime}</span>/<span>{duration}</span>
+                <span>{currentFormatedTime}</span>/<span>{durationFormatedTime}</span>
             </div>
 
             <progress className={styles.progressBar} value={currentTime} max={duration} />
